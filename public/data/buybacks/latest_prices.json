@@ -709,6 +709,7 @@
 {"stock_code":"100790","price_date":"2026-12-30","close":26900.0,"source":"naver_listing","change_rate":0.1002,"issued_shares":null,"market_cap_krw":1428943548200,"change_code":null},
 {"stock_code":"100840","price_date":"2026-12-30","close":28750.0,"source":"naver_listing","change_rate":-0.0035,"issued_shares":null,"market_cap_krw":568131855000,"change_code":null},
 {"stock_code":"101160","price_date":"2026-12-30","close":24300.0,"source":"naver_listing","change_rate":0.0041,"issued_shares":null,"market_cap_krw":401217129900,"change_code":null},
+{"stock_code":"101170","price_date":"2026-12-30","close":10560.0,"source":"naver_listing","change_rate":0.0497,"issued_shares":null,"market_cap_krw":142560000000,"change_code":null},
 {"stock_code":"101490","price_date":"2026-12-30","close":34800.0,"source":"naver_listing","change_rate":0.025,"issued_shares":null,"market_cap_krw":741944839200,"change_code":null},
 {"stock_code":"101730","price_date":"2026-12-30","close":5050.0,"source":"naver_listing","change_rate":-0.0232,"issued_shares":null,"market_cap_krw":420836780800,"change_code":null},
 {"stock_code":"101930","price_date":"2026-12-30","close":7610.0,"source":"naver_listing","change_rate":0.0174,"issued_shares":null,"market_cap_krw":347736446310,"change_code":null},
